@@ -1,12 +1,11 @@
 # ============================================================
 #  THALIA DASHBOARD — DUMMY DATA GENERATOR
-#  Author: You!
+#  Author: Vidhit
 #  What this script does:
 #    - Creates two CSV files: customers.csv and orders.csv
-#    - Data is fictional but realistic, based on Thalia's
-#      publicly reported numbers (€2.2B revenue, German cities)
+#    - Data is fictional but realistic, based on "Thalia's
+#      publicly reported numbers" (€2.2B revenue, German cities)
 #  Libraries used: random, csv, datetime — all built into Python
-#  No installation needed!
 # ============================================================
 
 
@@ -28,7 +27,7 @@ random.seed(42)
 
 
 # ── STEP 3: Define reference data ────────────────────────────
-# These are the real German cities where Thalia operates,
+# cities where Thalia operates,
 # mapped to the 4 regions shown in the dashboard filter.
 
 cities = {
